@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Output files
+out.json
+payload.json
+data/*.json
+!data/.gitkeep
+
+# Logs
+*.log
+debug.log
+
+# Docker (no longer used)
+# docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.bak
+*.tmp
+
+# Generated MCP config (contains user-specific paths)
+claude_desktop_config.json
+
+# Tests
+tests/
+
+# Scripts (except setup.sh)
+setup_fury.sh
+start.sh
+update_docs.py
+generate_mcp_config.py
+TEST_CHECKLIST.md
+
+# Lock files
+uv.lock
+
+# Temporary files
+GEMINI.md
+

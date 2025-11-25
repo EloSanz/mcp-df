@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "nosql": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/your/mcp-nosql/project",
+        "run",
+        "python",
+        "nosql_stdio_server.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
+
+

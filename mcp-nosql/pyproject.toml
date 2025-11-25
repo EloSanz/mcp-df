@@ -1,0 +1,45 @@
+[project]
+name = "mcp-nosql"
+version = "0.1.0"
+description = "MCP server for NoSQL queries using fury CLI"
+authors = [{name = "esanz", email = "eliseo.sanz@mercadolibre.com"}]
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "pyyaml>=6.0.2",
+    "aiofiles>=23.2.1",
+    "fastmcp>=0.2.0",
+    "pytest-asyncio>=0.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest-asyncio>=0.26.0",
+    "pre-commit>=4.2.0",
+    "pytest>=8.0.0",
+    "pytest-cov>=6.1.1",
+    "pytest-mock>=3.14.0",
+]
+
+[project.scripts]
+nosql-mcp = "nosql_stdio_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.isort]
+profile = "black"
+
+[tool.flake8]
+max-line-length = 140
+exclude = ".git,__pycache__,build,dist"
+
+[tool.black]
+line-length = 140
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
